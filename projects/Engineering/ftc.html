@@ -91,7 +91,7 @@
                                 Your browser does not support this video.
                             </video>
                             <figcaption>
-                                <span>Final robot (MTI comp) demo </span>
+                                <span>Final robot (Maryland Tech Invitational) demo </span>
                                 <span class="gallery-counter">1 / 3</span>
                             </figcaption>
                         </figure>
@@ -120,18 +120,16 @@
                         <li>Active intake mechanism with 4 rows of compliant flippers, all belt-driven via one motor.
                             The outermost row extends/drops out of the robot frame to reach pixels further into the
                             field (180mm extra reach), and this drop-down function
-                            is actuated by a servo-drived linkage. The intake feeds pixels up a ramp directly into the
-                            end-effector.</li>
+                            is actuated by a servo-driven linkage. The intake feeds pixels up a ramp directly into the
+                            end effector.</li>
                         <li>Custom chassis machined out of polycarbonate inner plates and aluminum outer plates,
-                            packaging 4 omnidirectional wheels that are each belt-driven to a 435 RPM motor.</li>
-                        <li>The linear lift system uses telescoping aluminum slides to reach ~870mm of extension, in
-                            which the end effector is mounted
-                            on. The linear slides are routed with string and pulleys, and actuated with a winch on a
+                            packaging 4 omnidirectional wheels that are each belt-driven by its own 435 RPM motor.</li>
+                        <li>The linear lift system uses telescoping aluminum slides to reach ~870mm of extension, which carry the end effector. The linear slides are routed with string and pulleys, and actuated with a winch on a
                             motor. </li>
                         <li>End effector has 2 degrees of freedom: pitch and roll, and holds 2 pixels at a time.
                             The end effector releases pixels one-by-one using a servo-actuated compliant TPU latch.
                             Final design incorporates a universal joint with
-                            springs for stability, allowing the bucket to "mesh" flatly with the angled scoreboard in
+                            springs for stability, allowing the bucket to sit flush with the angled scoreboard in
                             most orientations (credit to teammate for U-joint
                             implementation).
                         </li>
@@ -217,7 +215,7 @@
                                 Your browser does not support this video.
                             </video>
                             <figcaption>
-                                <span>States robot design, passive bucket demonstration; single compliant servo-actuated
+                                <span>States robot design, passive bucket demo; single compliant servo-actuated
                                     latch provides full control over pixel release</span>
                                 <span class="gallery-counter">1 / 3</span>
                             </figcaption>
@@ -231,7 +229,7 @@
                                 Your browser does not support this video.
                             </video>
                             <figcaption>
-                                <span>January: states robot scoring demonstration</span>
+                                <span>January: states robot scoring demo</span>
                                 <span class="gallery-counter">1 / 3</span>
                             </figcaption>
                         </figure>
@@ -271,23 +269,21 @@
                 <!-- Section text -->
                 <div class="project-text">
                     <p>
-                        <strong>Ideation: </strong> At the beginning of the season, I brainstormed multiple design
-                        concepts for intakes and end effectors with my teammates.
-                        We landed on an active-style intake (compliant attachments sweep in pixels) as opposed to a
-                        claw, and a "bucket-like" outtake, both of which would allow for more flexibility
-                        in driver precision. The choice of using linear slides instead of a main arm was made to
+                        <strong>Ideation: </strong> We landed on an active-style intake (compliant attachments sweep in pixels) as opposed to a
+                        claw and its variations, and a "bucket-like" outtake, both of which would allow for more tolerance for driver error. The choice of using linear slides instead of a main arm was made to
                         maximize the robot's reach and take minimal time in doing so.
                         <br>
                         <strong>Prototyping:</strong> I designed small-scale prototypes of the intake and end effector
                         in Onshape throughout the season and 3D printed designs to test them, before
                         eventually integrating the mechanisms into the full robot.
                         <br>
-                        <strong>Design progression (Images):</strong> One of the main challenges was creating a seamless
-                        transition from the intake into
-                        the bucket, as well as ensuring that the intake could reliably collect pixels from the field.
-                        Thus, I worked on multiple iterations of these mechanisms, with the goal
-                        of improving the reliability of pixel collection and deposit, and making design choices that
-                        allowed for easier driving.
+                        <strong>Problems & Solutions:</strong><ul>
+                            <li><u>Risk:</u> bucket dragging on floor while driving (slide 3) ⟶ made a ramp that feeds into elevated bucket (slide 4)</li>
+                            <li><u>Mass reduction:</u> initial bucket (slide 1) used continous flippers so it was large and heavy ⟶ new bucket (slide 6) was over 20% lighter, using a passive latch</li>
+                            <li><u>Problem:</u> surgical tubing flippers often slipped off (slide 4) and the compliant footprint was smaller than ideal ⟶ switched to custom
+                                TPU flippers, which improved intake consistency and assembly precision (slide 8).
+                            </li>
+                        </ul>
                     </p>
                 </div>
 
@@ -325,7 +321,7 @@
                         </figure>
 
                         <figure class="gallery-slide lightbox-trigger">
-                            <img src="../../assets/images/Engineering/FTC/tpu belt.png" alt="FTC robot mechanism">
+                            <img src="../../assets/images/Engineering/FTC/tpu belt.png" alt="FTC robot TPU belts">
                             <figcaption>
                                 <span>TPU belts on early prototypes! Saved shipping time and costs</span>
                                 <span class="gallery-counter">1 / 3</span>
@@ -333,7 +329,7 @@
                         </figure>
 
                         <figure class="gallery-slide lightbox-trigger">
-                            <img src="../../assets/images/Engineering/FTC/tpu flipper.png" alt="FTC robot prototype">
+                            <img src="../../assets/images/Engineering/FTC/tpu flipper.png" alt="FTC robot TPU flippers">
                             <figcaption>
                                 <span>Custom TPU flippers for the intake; designed solid PLA inner cores to mate with
                                     shafts</span>
@@ -354,18 +350,17 @@
                     <p>
                         <strong>"Suspended" Linkage: </strong> Since our drop-down intake bar extended past the robot
                         frame, the bar was at risk of colliding
-                        with the field or other robots, which would damage the linkage servo. To combat this, I came up
-                        with a suspended linkage design:
+                        with the field or other robots, which would damage the linkage servo ⟶ <u>Solution:</u> I developed a suspended linkage design:
                         the outer of the 2 rigid links was replaced with a chain of zip ties, and a spring was attached
                         to the bar such that the servo only needed to lift the bar up (the spring pulls the bar down).
                         Thus, if a collision occurred, the bar would
                         safely fold towards the robot, collapsing the zip tie chain and preventing damage to the linkage
-                        servo.
+                        servo. <u>Result: </u>No servo failures across 8 matches at Maryland Tech Invitational, and the drop-down intake function as needed.
                         <br>
                         <strong>TPU Experimentation: </strong> I'd discovered 3D printing only the previous year, so I
                         was very curious about TPU filament's compliant properties and
                         how we could leverage that into our design. I prototyped 3D printed TPU belts, which proved to
-                        be immensely helpful, timeline and cost-wise, for initial prototyping. I also protoyped
+                        be immensely helpful for saving time and money. I also protoyped
                         TPU flippers for the intake, as being able to adjust the geometry gave TPU flippers an advantage
                         over the "traditional" surgical tubing flippers that were widely used in FTC.
                     </p>
@@ -421,23 +416,21 @@
                     <p>
                         <strong>Results: </strong>
                     <ul>
-                        <li>Winning Alliance Captain (1st Place) at first qualifer; score range of 80 to 161</li>
-                        <li>Finalist Alliance at state championship; score range of 154 to 301, 2nd highest match score
+                        <li>Winning Alliance Captain (1st Place) at first qualifier; <u>score range of 80 to 161</u></li>
+                        <li>Finalist Alliance at state championship; <u>score range of 154 to 301</u>, 2nd highest match score
                             of the championship</li>
-                        <li>Competed in Maryland Tech Invitational (40 teams invited from across the globe, based on
-                            solo recorded match submission); score range of 285 to 339</li>
+                        <li>Competed in Maryland Tech Invitational (40 teams invited from across the globe, based on submitted recordings of solo matches); <u>score range of 285 to 339</u></li>
                     </ul>
-                    <strong>Reflections: </strong> This year in FTC was immensely fulfilling, and fueled my interest in
+                    <strong>Reflections: </strong> This year in FTC was immensely fulfilling and fueled my interest in
                     mechanical engineering
                     and creative problem-solving. I came into this season with minimal experience in mechanism design,
                     but took on the challenge of pushing our robot's design
                     beyond what our team had attempted in the past. Through many rounds of prototyping, testing, and
-                    iteration, I grew more confident in my abilities to turn ideas
+                    iteration, I grew more confident in my ability to turn to turn ideas
                     into working mechanisms and take on complex design challenges. For the first time in our team's
                     12-year history, we earned a spot at the Maryland Tech Invitational, competing alongside some
-                    of the best teams in the world, which was an incredible learning opportunity in itself. Overall, we
-                    set a new standard for what our team could achieve and built a foundation of
-                    knowledge for future seasons to build upon.
+                    of the best teams in the world, which was an incredible learning opportunity in itself. I'm thankful to have worked with driven and supportive teammates
+                     on this project, and receive constructive mentorship from our coach throughout the season.
                     </p>
                 </div>
 
@@ -446,7 +439,7 @@
         </section>
 
         <footer class="footer">
-            <a href="index.html">← Home</a>
+            <a href="../../index.html">← Home</a>
         </footer>
 
     </main>
