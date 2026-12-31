@@ -1,0 +1,1110 @@
+/* =================================
+   1. BASE STYLES
+================================= */
+
+:root {
+    --background: #f8fafb;
+    --surface: #ffffff;
+    --text: #26343d;
+    --muted: #71808a;
+    --line: #dce4e9;
+    --blue: #438db5;
+    --blue-dark: #234f6b;
+    --blue-pale: #e7f0f5;
+    --block-background: #f0f5f7;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+h1,
+h2 {
+    font-family: 'Lora', serif;
+    font-weight: 500;
+}
+
+h3 {
+    font-family: 'Source Sans 3', sans-serif;
+}
+
+a {
+    color: var(--blue-dark);
+    text-decoration: none;
+}
+
+a:hover {
+    color: var(--blue);
+    text-decoration: underline;
+}
+
+
+/* =================================
+   2. SHARED LAYOUT
+================================= */
+
+.wrap {
+    width: min(1000px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+.rule {
+    border: 0;
+    border-top: 1px solid var(--line);
+    margin: 0;
+}
+
+
+/* =================================
+   3. NAVIGATION
+================================= */
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.brand {
+    color: var(--text);
+    font-weight: 600;
+    font-size: 18px;
+}
+
+.nav {
+    display: flex;
+    gap: 25px;
+}
+
+.nav a {
+    color: var(--muted);
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.nav a.active {
+    color: var(--blue-dark);
+}
+
+
+/* =================================
+   4. INTRODUCTIONS
+================================= */
+
+/* Shared introduction styles */
+
+.intro {
+    padding: 85px 0 55px;
+}
+
+.compact-intro {
+    padding: 20px 0 15px;
+}
+
+.eyebrow {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    margin: 0 0 12px;
+}
+
+.intro h1 {
+    font-size: clamp(25px, 5vw, 35px);
+    line-height: 1.2;
+    letter-spacing: -1.3px;
+    margin: 0 0 18px;
+    font-weight: 600;
+}
+
+.intro p {
+    max-width: 660px;
+    margin: 0;
+    font-size: 16px;
+}
+
+.intro-links {
+    padding-top: 15px;
+    font-size: 14px;
+}
+
+.intro-links a {
+    color: var(--blue);
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.intro-links span {
+    color: var(--muted);
+    padding: 0 8px;
+}
+
+
+/* Homepage introduction with headshot */
+
+.home-intro {
+    display: flex;
+    align-items: stretch;
+    justify-content: space-between;
+    gap: 35px;
+    padding: 20px 0 20px;
+}
+
+.intro-content {
+    flex: 1;
+    max-width: 850px;
+    display: flex;
+    flex-direction: column;
+}
+
+.intro-image {
+    flex-shrink: 0;
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.intro-image img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    border-radius: 3px;
+}
+
+.home-intro .intro-links {
+    margin-top: auto;
+    margin-bottom: 0;
+}
+
+
+/* Engineering page introduction */
+
+.engineering-intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 240px;
+    align-items: center;
+    gap: 40px;
+    padding-top: 15px;
+}
+
+.engineering-content {
+    min-width: 0;
+}
+
+.engineering-image {
+    width: 240px;
+    justify-self: end;
+}
+
+.engineering-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    border-radius: 3px;
+}
+
+
+/* =================================
+   5. GENERAL PAGE SECTIONS
+================================= */
+
+.home-section {
+    padding: 5px 0 0;
+}
+
+.home-section h2 {
+    margin: 5px 0 0;
+}
+
+.home-section p {
+    margin: 5px 0 10px;
+}
+
+.home-section a {
+    color: var(--blue);
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 20px;
+}
+
+.section-heading h2 {
+    font-size: 30px;
+    font-weight: 600;
+    margin: 0;
+}
+
+.section-heading a {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.section-description {
+    color: var(--muted);
+    font-size: 16px;
+    margin: 5px 0 15px;
+}
+
+
+/* =================================
+   6. HOMEPAGE PORTFOLIO LINKS
+================================= */
+
+.portfolio-links {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+    margin: 25px 0 20px;
+}
+
+.portfolio-block {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 22px;
+    background: var(--block-background);
+    border: 2px solid #e3eaee;
+    border-radius: 5px;
+    text-decoration: none;
+    color: var(--text);
+    transition: background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.portfolio-block h2 {
+    font-family: 'Lora', serif;
+    font-size: 25px;
+    font-weight: 600;
+    margin: 0 0 10px;
+}
+
+.portfolio-block img {
+    display: block;
+    width: 75%;
+    aspect-ratio: 5 / 4;
+    object-fit: cover;
+    border-radius: 4px;
+    margin: 0 0 5px;
+    transition: opacity 0.2s ease;
+}
+
+.portfolio-block:hover {
+    background: var(--blue-pale);
+    border-color: var(--blue);
+    color: var(--blue-dark);
+    text-decoration: none;
+    transform: translateY(-3px);
+}
+
+.portfolio-block:hover img {
+    opacity: 0.9;
+}
+
+.portfolio-block:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 4px;
+}
+
+
+/* =================================
+   7. ENGINEERING PAGE: SKILLS
+================================= */
+
+.skills {
+    margin: 10px 0 15px;
+    max-width: 760px;
+}
+
+.skills h2 {
+    font-size: 20px;
+    font-weight: 600;
+    margin: 0 0 12px;
+}
+
+.skills p {
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 5px 0;
+}
+
+.skills strong {
+    font-weight: 600;
+}
+
+.projects-section {
+    width: 100%;
+    margin: 5px 0 0;
+}
+
+.projects-section h2 {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+
+/* =================================
+   8. ENGINEERING PAGE: PROJECT GRID
+================================= */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.project {
+    display: flex;
+    flex-direction: column;
+    padding: 18px;
+    background: var(--block-background);
+    border: 2px solid #e3eaee;
+    border-radius: 4px;
+    text-decoration: none;
+    color: var(--text);
+    transition: background 0.2s ease,
+        border-color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.project:hover {
+    background: var(--blue-pale);
+    border-color: var(--blue);
+    color: var(--blue-dark);
+    text-decoration: none;
+    transform: translateY(-3px);
+}
+
+.project img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1.4;
+    object-fit: cover;
+    border-radius: 3px;
+    margin: 0 0 15px;
+    transition: opacity 0.2s ease;
+}
+
+.project:hover img {
+    opacity: 0.9;
+}
+
+.project h2,
+.project h3 {
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin: 0 0 1px;
+}
+
+.project .date {
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 5px;
+}
+
+.project p {
+    font-size: 16px;
+    color: #58666f;
+    margin: 0;
+}
+
+.project:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 4px;
+}
+
+
+/* =================================
+   9. CREATIVE PROJECTS
+================================= */
+
+.creative-preview {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    max-width: 600px;
+    padding: 13px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.creative-preview a {
+    font-weight: 600;
+}
+
+.creative-preview span {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.creative-list {
+    max-width: 760px;
+}
+
+.creative-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 25px;
+    padding: 22px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.creative-item h2 {
+    font-size: 18px;
+    margin: 0 0 5px;
+}
+
+.creative-item h2 a {
+    color: var(--text);
+}
+
+.creative-item p {
+    color: #58666f;
+    font-size: 14px;
+    margin: 0;
+    max-width: 550px;
+}
+
+.creative-item .date {
+    white-space: nowrap;
+}
+
+
+/* =================================
+   10. INDIVIDUAL PROJECT PAGES
+================================= */
+
+/* Page width and header */
+
+.project-page {
+    width: min(1100px, calc(100% - 48px));
+    margin: 0 auto;
+}
+
+.project-breadcrumb {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--muted);
+    margin: 10px 0 0;
+}
+
+.project-breadcrumb a {
+    color: var(--blue);
+    text-decoration: none;
+}
+
+.project-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.project-header {
+    margin-bottom: 25px;
+}
+
+.project-header h1 {
+    font-family: 'Lora', serif;
+    font-size: 36px;
+    font-weight: 600;
+    line-height: 1.05;
+    margin: 10px 0 5px;
+    color: var(--text);
+}
+
+.project-meta {
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 15px;
+    color: var(--muted);
+    line-height: 1.4;
+    margin: 2px 0 5px;
+}
+
+
+/* Hero image and introduction */
+
+.project-overview {
+    display: grid;
+    grid-template-columns: 25% minmax(0, 1fr);
+    align-items: start;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.art-overview {
+    grid-template-columns: 10% minmax(0, 1fr);
+}
+
+.project-hero {
+    width: 100%;
+    margin: 0;
+}
+
+.project-hero img {
+    display: block;
+    width: 100%;
+    max-width: none;
+    height: auto;
+    border-radius: 3px;
+}
+
+.project-intro {
+    width: 100%;
+    max-width: 1000px;
+    font-size: 16px;
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+}
+
+
+/* Project content sections */
+
+.project-section {
+    margin-bottom: 15px;
+}
+
+.project-section h2 {
+    font-family: 'Lora', serif;
+    font-size: 26px;
+    font-weight: 600;
+    margin: 0 0 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+}
+
+
+/* Image and text layout */
+
+.project-content {
+    display: grid;
+    grid-template-columns: 45% minmax(0, 1fr);
+    align-items: start;
+    gap: 30px;
+    padding-top: 5px;
+}
+
+
+/* =================================
+   PROJECT IMAGE CAROUSEL
+================================= */
+
+/* Carousel container */
+
+.project-gallery {
+    position: relative;
+    width: 100%;
+    min-width: 0;
+}
+
+/* Image counter */
+
+.gallery-counter {
+    text-align: center;
+    font-size: 13px;
+    color: var(--muted);
+    margin-bottom: 5px;
+}
+
+/* Horizontal image track */
+
+.gallery-track {
+    position: relative;
+    display: flex;
+    width: 100%;
+    min-width: 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+    scroll-behavior: smooth;
+}
+
+.gallery-track::-webkit-scrollbar {
+    display: none;
+}
+
+/* Individual slides */
+
+.gallery-slide {
+    flex: 0 0 100%;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    box-sizing: border-box;
+    margin: 0;
+    overflow: hidden;
+    position: relative;
+    scroll-snap-align: start;
+}
+
+.gallery-slide img,
+.gallery-slide video {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: contain;
+    background: var(--block-background);
+    border: none;
+    outline: none;
+    border-radius: 3px;
+}
+
+.gallery-slide figcaption {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+    color: var(--muted);
+    margin-top: 10px;
+    line-height: 1.5;
+}
+
+.gallery-counter {
+    flex-shrink: 0;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+/* Navigation arrows */
+
+.gallery-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 2;
+    border: none;
+    background: rgba(248, 250, 251, 0.9);
+    color: var(--blue-dark);
+    font-size: 25px;
+    padding: 8px 11px;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: background 0.2s ease;
+}
+
+.gallery-arrow:hover {
+    background: var(--blue-pale);
+}
+
+.gallery-arrow.prev {
+    left: 5px;
+}
+
+.gallery-arrow.next {
+    right: 5px;
+}
+
+.gallery-arrow:disabled {
+    opacity: 0.3;
+    cursor: default;
+}
+
+.gallery-arrow:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 3px;
+}
+
+
+/* Project descriptions */
+
+.project-text {
+    min-width: 0;
+    font-size: 16px;
+    line-height: 1.75;
+}
+
+.project-text p {
+    margin: 0 0 15px;
+}
+
+
+/* =================================
+   END INDIVIDUAL PROJECT PAGES
+================================= */
+
+/* =================================
+   CREATIVE ART GALLERY
+================================= */
+
+.art-gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.art-item {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    margin: 0;
+    overflow: hidden;
+    background: var(--block-background);
+    border-radius: 4px;
+}
+
+/* Images and videos */
+
+.art-item img,
+.art-item video {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    transition: opacity 0.25s ease;
+}
+
+/* Caption overlay */
+
+.art-item figcaption {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+
+    background: rgba(35, 79, 107, 0.78);
+    color: white;
+
+    font-size: 15px;
+    text-align: center;
+    line-height: 1.5;
+
+    opacity: 0;
+    transition: opacity 0.25s ease;
+    pointer-events: none;
+}
+
+/* Hover and keyboard interaction */
+
+.art-item:hover figcaption,
+.art-item:focus-within figcaption {
+    opacity: 1;
+}
+
+.art-item:hover img,
+.art-item:hover video {
+    opacity: 0.75;
+}
+
+/* Responsive layout */
+
+@media (max-width: 700px) {
+    .art-gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .art-gallery {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Keep captions accessible on touchscreens */
+
+@media (hover: none) {
+    .art-item figcaption {
+        opacity: 1;
+        align-items: flex-end;
+        justify-content: flex-start;
+        background: linear-gradient(
+            transparent,
+            rgba(35, 79, 107, 0.8)
+        );
+        padding: 12px;
+    }
+}
+
+/* =================================
+   SHARED IMAGE LIGHTBOX
+================================= */
+
+/* Clickable images */
+
+.lightbox-trigger {
+    cursor: pointer;
+}
+
+/* Popup background */
+
+.lightbox {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+
+    background: rgba(20, 30, 38, 0.90);
+
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+
+    padding: 50px;
+}
+
+/* Visible popup */
+
+.lightbox.active {
+    display: flex;
+}
+
+/* Enlarged image */
+
+.lightbox img {
+    display: block;
+    max-width: 90%;
+    max-height: 80vh;
+    width: auto;
+    height: auto;
+
+    object-fit: contain;
+    border-radius: 3px;
+}
+
+/* Caption */
+
+.lightbox-caption {
+    color: white;
+    font-family: 'Source Sans 3', sans-serif;
+    font-size: 15px;
+    text-align: center;
+    line-height: 1.5;
+
+    margin-top: 15px;
+}
+
+/* Close button */
+
+.lightbox-close {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+
+    border: none;
+    background: none;
+    color: white;
+
+    font-size: 36px;
+    font-family: 'Source Sans 3', sans-serif;
+    cursor: pointer;
+
+    transition: opacity 0.2s ease;
+}
+
+.lightbox-close:hover {
+    opacity: 0.65;
+}
+
+/* Responsive sizing */
+
+@media (max-width: 600px) {
+    .lightbox {
+        padding: 20px;
+    }
+
+    .lightbox img {
+        max-width: 100%;
+        max-height: 75vh;
+    }
+
+    .lightbox-close {
+        top: 10px;
+        right: 18px;
+    }
+}
+
+/* Project gallery slides */
+
+.gallery-slide {
+    position: relative;
+    margin: 0;
+}
+
+/* Image */
+
+.gallery-slide img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    cursor: pointer;
+    transition: opacity 0.25s ease;
+}
+
+.gallery-slide img:hover {
+    opacity: 0.85;
+    background: var(--block-background);
+}
+
+/* Caption stays beneath the image */
+
+.gallery-slide figcaption {
+    position: static;
+    padding: 10px 0 0;
+    background: none;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.5;
+    text-align: center;
+    opacity: 1;
+}
+
+/* =================================
+   11. FOOTER
+================================= */
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid var(--line);
+    padding: 20px 0;
+    color: var(--muted);
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 30px;
+}
+
+
+/* =================================
+   12. RESPONSIVE LAYOUT
+================================= */
+
+/* Tablet and smaller */
+
+@media (max-width: 700px) {
+    .project-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .intro {
+        padding-top: 55px;
+    }
+
+    .creative-item {
+        display: block;
+    }
+
+    .creative-item .date {
+        display: block;
+        margin-top: 8px;
+    }
+
+    .project-overview {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .project-content {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 600px) {
+    .home-intro {
+        flex-direction: column-reverse;
+        align-items: flex-start;
+        gap: 25px;
+    }
+
+    .intro-image {
+        width: 175px;
+    }
+
+    .engineering-intro {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .engineering-image {
+        width: min(100%, 240px);
+        justify-self: start;
+    }
+
+    .portfolio-links {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+}
+
+
+/* Small mobile */
+
+@media (max-width: 480px) {
+    .wrap {
+        width: calc(100% - 32px);
+    }
+
+    .project-page {
+        width: calc(100% - 32px);
+    }
+
+    .top {
+        display: block;
+    }
+
+    .nav {
+        flex-wrap: wrap;
+        gap: 17px;
+        margin-top: 12px;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading {
+        align-items: baseline;
+    }
+
+    .creative-preview {
+        display: block;
+    }
+
+    .creative-preview span {
+        display: block;
+    }
+
+    .footer {
+        display: block;
+    }
+
+    .footer span {
+        display: block;
+        margin-top: 5px;
+    }
+}

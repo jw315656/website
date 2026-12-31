@@ -1,0 +1,587 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>FTC Robot — Jingjing Wu</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <main class="wrap project-page">
+        <header class="top">
+            <a class="brand" href="../../index.html">Jingjing Wu</a>
+            <nav class="nav">
+                <a href="../../index.html">home</a>
+                <a href="../../engineering.html" class="active">engineering</a>
+                <a href="../../creative.html">creative</a>
+                <a href="../../about.html">about</a>
+            </nav>
+        </header>
+        <div class="project-breadcrumb">
+            <a href="../../engineering.html"> ⟵ Back to Portfolio </a>
+        </div>
+
+        <!-- Project Header -->
+        <section class="project-header">
+
+            <h1>FIRST Tech Challenge CENTERSTAGE Robot</h1>
+
+            <p class="project-meta">
+                2023-2024 &nbsp;·&nbsp;
+                Mechanical Design Lead, Team 6417 Blu Cru
+            </p>
+
+            <div class="project-overview">
+
+                <div class="project-hero">
+                    <img src="../../assets/images/Engineering/FTC/ftc_cinematic.jpg" alt="FTC robot">
+                </div>
+
+                <p class="project-intro">
+                    <strong>Objective:</strong> Designed and built a competitive robot for the FTC CENTERSTAGE
+                    competition. The season's
+                    game primarily revolved around collecting flat,
+                    hexagonal game elements called "pixels", and depositing them onto an angled scoreboard. I took on
+                    the role of mechanical design lead,
+                    designing over 80% of the robot's mechanical systems in Onshape, including the drivetrain, intake,
+                    and general
+                    deposit architecture.
+                    <br><br> <strong>Tools/Software:</strong> Onshape, 3D printing, 3-axis CNC milling and CAM
+                    toolpathing (Fusion360)
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Project Content -->
+        <section class="project-section">
+
+            <h2>01 / Overview</h2>
+
+            <div class="project-content">
+
+                <!-- Image carousel -->
+                <div class="project-gallery">
+
+                    <button class="gallery-arrow prev" aria-label="Previous image">
+                        &#10094;
+                    </button>
+
+                    <div class="gallery-track">
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Engineering/FTC/blucru_mtirender.png" alt="Final MTI Render">
+                            <figcaption>
+                                <span>Final Robot Design Render</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <video controls playsinline preload="metadata">
+                                <source src="../../assets/videos/Engineering/FTC/blucrumti.mp4" type="video/mp4">
+                                Your browser does not support this video.
+                            </video>
+                            <figcaption>
+                                <span>Final robot (MTI comp) demo </span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Engineering/FTC/mti_duo.jpg" alt="MTI Match">
+                            <figcaption>
+                                <span>Blu Cru competing at the Maryland Tech Invitational</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                    </div>
+
+                    <button class="gallery-arrow next" aria-label="Next image">
+                        &#10095;
+                    </button>
+
+                </div>
+
+                <!-- Section text -->
+                <div class="project-text">
+                    <p>
+                        <strong>Mechanisms Overview: </strong>
+                    <ul>
+                        <li>Active intake mechanism with 4 rows of compliant flippers, all belt-driven via one motor.
+                            The outermost row extends/drops out of the robot frame to reach pixels further into the
+                            field (180mm extra reach), and this drop-down function
+                            is actuated by a servo-drived linkage. The intake feeds pixels up a ramp directly into the
+                            end-effector.</li>
+                        <li>Custom chassis machined out of polycarbonate inner plates and aluminum outer plates,
+                            packaging 4 omnidirectional wheels that are each belt-driven to a 435 RPM motor.</li>
+                        <li>The linear lift system uses telescoping aluminum slides to reach ~870mm of extension, in
+                            which the end effector is mounted
+                            on. The linear slides are routed with string and pulleys, and actuated with a winch on a
+                            motor. </li>
+                        <li>End effector has 2 degrees of freedom: pitch and roll, and holds 2 pixels at a time.
+                            The end effector releases pixels one-by-one using a servo-actuated compliant TPU latch.
+                            Final design incorporates a universal joint with
+                            springs for stability, allowing the bucket to "mesh" flatly with the angled scoreboard in
+                            most orientations (credit to teammate for U-joint
+                            implementation).
+                        </li>
+                    </ul>
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="project-section">
+
+            <h2>02 / Design Process </h2>
+
+            <div class="project-content">
+
+                <!-- Image carousel -->
+                <div class="project-gallery">
+
+                    <button class="gallery-arrow prev" aria-label="Previous image">
+                        &#10094;
+                    </button>
+
+                    <div class="gallery-track">
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Engineering/FTC/earlystagebucket.png"
+                                alt="Early Stage Bucket">
+                            <figcaption>
+                                <span>Early stage bucket design; it had its own active intake functionality, but was
+                                    heavy/large</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Engineering/FTC/earlystageramp.png" alt="Early Stage Ramp">
+                            <figcaption>
+                                <span>Early stage intake design; 2 fixed rows of belt-driven flippers (surgical
+                                    tubing)</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <video controls playsinline preload="metadata">
+
+                                <source src="../../assets/videos/Engineering/FTC/Blu Cru pre qualifer.mp4"
+                                    type="video/mp4">
+
+                                Your browser does not support this video.
+                            </video>
+                            <figcaption>
+                                <span>November: both early stage designs in action (qualifier design after more
+                                    additions)</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Engineering/FTC/statesrobot.png" alt="States Robot">
+                            <figcaption>
+                                <span>States robot design; changed intake to a ramp with a drop-down row, which fed into
+                                    a passive bucket - more reliable and lighter end effector</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Engineering/FTC/statesrobotinterior.png" alt="States Robot">
+                            <figcaption>
+                                <span>States robot design; interior visual (pixels feed into bucket from the
+                                    ramp)</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <video controls playsinline preload="metadata">
+                                <source src="../../assets/videos/Engineering/FTC/statesbucketdemo.mp4" type="video/mp4">
+
+                                Your browser does not support this video.
+                            </video>
+                            <figcaption>
+                                <span>States robot design, passive bucket demonstration; single compliant servo-actuated
+                                    latch provides full control over pixel release</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <video controls playsinline preload="metadata">
+
+                                <source src="../../assets/videos/Engineering/FTC/Blu Cru states.mp4" type="video/mp4">
+
+                                Your browser does not support this video.
+                            </video>
+                            <figcaption>
+                                <span>January: states robot scoring demonstration</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Engineering/FTC/mti intake cad.png" alt="States Robot">
+                            <figcaption>
+                                <span>Off-season invitational (MTI) intake design; wider ramp for more collection range,
+                                    optimized shaft configuration and compliant TPU flipper
+                                    geometry
+                                </span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <video controls playsinline preload="metadata">
+
+                                <source src="../../assets/videos/Engineering/FTC/mti intake demo.mp4" type="video/mp4">
+
+                                Your browser does not support this video.
+                            </video>
+                            <figcaption>
+                                <span>April: MTI robot demo</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                    </div>
+
+                    <button class="gallery-arrow next" aria-label="Next image">
+                        &#10095;
+                    </button>
+
+                </div>
+
+                <!-- Section text -->
+                <div class="project-text">
+                    <p>
+                        <strong>Ideation: </strong> At the beginning of the season, I brainstormed multiple design
+                        concepts for intakes and end effectors with my teammates.
+                        We landed on an active-style intake (compliant attachments sweep in pixels) as opposed to a
+                        claw, and a "bucket-like" outtake, both of which would allow for more flexibility
+                        in driver precision. The choice of using linear slides instead of a main arm was made to
+                        maximize the robot's reach and take minimal time in doing so.
+                        <br>
+                        <strong>Prototyping:</strong> I designed small-scale prototypes of the intake and end effector
+                        in Onshape throughout the season and 3D printed designs to test them, before
+                        eventually integrating the mechanisms into the full robot.
+                        <br>
+                        <strong>Design progression (Images):</strong> One of the main challenges was creating a seamless
+                        transition from the intake into
+                        the bucket, as well as ensuring that the intake could reliably collect pixels from the field.
+                        Thus, I worked on multiple iterations of these mechanisms, with the goal
+                        of improving the reliability of pixel collection and deposit, and making design choices that
+                        allowed for easier driving.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="project-section">
+
+            <h2>03 / Innovative Highlights</h2>
+
+            <div class="project-content">
+
+                <!-- Image carousel -->
+                <div class="project-gallery">
+
+                    <button class="gallery-arrow prev" aria-label="Previous image">
+                        &#10094;
+                    </button>
+
+                    <div class="gallery-track">
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <video controls playsinline preload="metadata">
+
+                                <source src="../../assets/videos/Engineering/FTC/suspended linkage.mp4"
+                                    type="video/mp4">
+
+                                Your browser does not support this video.
+                            </video>
+                            <figcaption>
+                                <span>Suspended linkage design for the drop-down intake (MTI)</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Engineering/FTC/tpu belt.png" alt="FTC robot mechanism">
+                            <figcaption>
+                                <span>TPU belts on early prototypes! Saved shipping time and costs</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Engineering/FTC/tpu flipper.png" alt="FTC robot prototype">
+                            <figcaption>
+                                <span>Custom TPU flippers for the intake; designed solid PLA inner cores to mate with
+                                    shafts</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                    </div>
+
+                    <button class="gallery-arrow next" aria-label="Next image">
+                        &#10095;
+                    </button>
+
+                </div>
+
+                <!-- Section text -->
+                <div class="project-text">
+                    <p>
+                        <strong>"Suspended" Linkage: </strong> Since our drop-down intake bar extended past the robot
+                        frame, the bar was at risk of colliding
+                        with the field or other robots, which would damage the linkage servo. To combat this, I came up
+                        with a suspended linkage design:
+                        the outer of the 2 rigid links was replaced with a chain of zip ties, and a spring was attached
+                        to the bar such that the servo only needed to lift the bar up (the spring pulls the bar down).
+                        Thus, if a collision occurred, the bar would
+                        safely fold towards the robot, collapsing the zip tie chain and preventing damage to the linkage
+                        servo.
+                        <br>
+                        <strong>TPU Experimentation: </strong> I'd discovered 3D printing only the previous year, so I
+                        was very curious about TPU filament's compliant properties and
+                        how we could leverage that into our design. I prototyped 3D printed TPU belts, which proved to
+                        be immensely helpful, timeline and cost-wise, for initial prototyping. I also protoyped
+                        TPU flippers for the intake, as being able to adjust the geometry gave TPU flippers an advantage
+                        over the "traditional" surgical tubing flippers that were widely used in FTC.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="project-section">
+
+            <h2>04 / Results & Outcomes</h2>
+
+            <div class="project-content">
+
+                <!-- Image carousel -->
+                <div class="project-gallery">
+
+                    <button class="gallery-arrow prev" aria-label="Previous image">
+                        &#10094;
+                    </button>
+
+                    <div class="gallery-track">
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Engineering/FTC/wac qual.jpg" alt="WAC at Qual">
+                            <figcaption>
+                                <span>Winning Alliance Captain + Inspire Award 1st at our first qualifier of the
+                                    season!</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Engineering/FTC/blu cru with lightsaders.jpg"
+                                alt="MTI alliance">
+                            <figcaption>
+                                <span>Maryland Tech Invitational match with 12928 Lightsaders from Texas!</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                    </div>
+
+                    <button class="gallery-arrow next" aria-label="Next image">
+                        &#10095;
+                    </button>
+
+                </div>
+
+                <!-- Section text -->
+                <div class="project-text">
+                    <p>
+                        <strong>Results: </strong>
+                    <ul>
+                        <li>Winning Alliance Captain (1st Place) at first qualifer; score range of 80 to 161</li>
+                        <li>Finalist Alliance at state championship; score range of 154 to 301, 2nd highest match score
+                            of the championship</li>
+                        <li>Competed in Maryland Tech Invitational (40 teams invited from across the globe, based on
+                            solo recorded match submission); score range of 285 to 339</li>
+                    </ul>
+                    <strong>Reflections: </strong> This year in FTC was immensely fulfilling, and fueled my interest in
+                    mechanical engineering
+                    and creative problem-solving. I came into this season with minimal experience in mechanism design,
+                    but took on the challenge of pushing our robot's design
+                    beyond what our team had attempted in the past. Through many rounds of prototyping, testing, and
+                    iteration, I grew more confident in my abilities to turn ideas
+                    into working mechanisms and take on complex design challenges. For the first time in our team's
+                    12-year history, we earned a spot at the Maryland Tech Invitational, competing alongside some
+                    of the best teams in the world, which was an incredible learning opportunity in itself. Overall, we
+                    set a new standard for what our team could achieve and built a foundation of
+                    knowledge for future seasons to build upon.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <a href="index.html">← Home</a>
+        </footer>
+
+    </main>
+
+    <script>
+        document.querySelectorAll('.project-gallery').forEach(gallery => {
+
+            const track = gallery.querySelector('.gallery-track');
+            const prev = gallery.querySelector('.gallery-arrow.prev');
+            const next = gallery.querySelector('.gallery-arrow.next');
+
+            const originalSlides = Array.from(
+                track.querySelectorAll('.gallery-slide')
+            );
+
+            const total = originalSlides.length;
+
+            if (total === 0) return;
+
+            // Create duplicate slides for seamless looping
+            const firstClone = originalSlides[0].cloneNode(true);
+            const lastClone = originalSlides[total - 1].cloneNode(true);
+
+            track.appendChild(firstClone);
+            track.insertBefore(lastClone, originalSlides[0]);
+
+            const slides = Array.from(
+                track.querySelectorAll('.gallery-slide')
+            );
+
+            // Get the actual position of each slide
+            function getSlidePosition(index) {
+                const trackRect = track.getBoundingClientRect();
+                const slideRect = slides[index].getBoundingClientRect();
+
+                return slideRect.left - trackRect.left + track.scrollLeft;
+            }
+
+            function getCurrentPosition() {
+                let closest = 0;
+                let smallestDistance = Infinity;
+
+                slides.forEach((slide, index) => {
+                    const distance = Math.abs(
+                        track.scrollLeft - getSlidePosition(index)
+                    );
+
+                    if (distance < smallestDistance) {
+                        smallestDistance = distance;
+                        closest = index;
+                    }
+                });
+
+                return closest;
+            }
+
+            // Start at the first original slide
+            track.style.scrollBehavior = 'auto';
+            track.scrollLeft = getSlidePosition(1);
+
+            requestAnimationFrame(() => {
+                track.style.scrollBehavior = '';
+            });
+
+            function updateGallery() {
+                const position = getCurrentPosition();
+                const index = (position - 1 + total) % total;
+
+                gallery.querySelectorAll('.gallery-counter').forEach(counter => {
+                    counter.textContent = `${index + 1} / ${total}`;
+                });
+            }
+
+            function goToSlide(position) {
+                track.scrollTo({
+                    left: getSlidePosition(position),
+                    behavior: 'smooth'
+                });
+            }
+
+            function pauseInactiveVideos() {
+                const position = getCurrentPosition();
+
+                slides.forEach((slide, index) => {
+                    slide.querySelectorAll('video').forEach(video => {
+                        if (index !== position) {
+                            video.pause();
+                        }
+                    });
+                });
+            }
+
+            prev.addEventListener('click', () => {
+                goToSlide(getCurrentPosition() - 1);
+            });
+
+            next.addEventListener('click', () => {
+                goToSlide(getCurrentPosition() + 1);
+            });
+
+            // Handle infinite looping
+            track.addEventListener('scrollend', () => {
+                const position = getCurrentPosition();
+
+                if (position === 0) {
+                    track.style.scrollBehavior = 'auto';
+                    track.scrollLeft = getSlidePosition(total);
+                    track.style.scrollBehavior = '';
+                }
+
+                if (position === total + 1) {
+                    track.style.scrollBehavior = 'auto';
+                    track.scrollLeft = getSlidePosition(1);
+                    track.style.scrollBehavior = '';
+                }
+
+                updateGallery();
+                pauseInactiveVideos();
+            });
+
+            track.addEventListener('scroll', () => {
+                updateGallery();
+                pauseInactiveVideos();
+            });
+
+            updateGallery();
+
+        });
+    </script>
+
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <img src="" alt="">
+    </div>
+    <script src="../../js/lightbox.js"></script>
+</body>
+
+</html>

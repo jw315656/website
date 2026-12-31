@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>MASLAB Robot — Jingjing Wu</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <main class="wrap project-page">
+        <header class="top">
+            <a class="brand" href="../../index.html">Jingjing Wu</a>
+            <nav class="nav">
+                <a href="../../index.html">home</a>
+                <a href="../../engineering.html" class="active">engineering</a>
+                <a href="../../creative.html">creative</a>
+                <a href="../../about.html">about</a>
+            </nav>
+        </header>
+        <div class="project-breadcrumb">
+            <a href="../../engineering.html"> ⟵ Back to Portfolio </a>
+        </div>
+
+        <!-- Project Header -->
+        <section class="project-header">
+
+            <h1>Mobile Autonomous Systems Laboratory (MASLAB) Robot</h1>
+
+            <p class="project-meta">
+                Jan 2026 &nbsp;·&nbsp;
+                Mechanical Design Lead, 4-person team
+            </p>
+
+            <div class="project-overview">
+
+                <div class="project-hero">
+                    <img src="../../assets/images/Engineering/MASLAB/maslab_headshot.jpg" alt="MASLAB Robot">
+                </div>
+
+                <p class="project-intro">
+                    <strong>Objective:</strong> This project took place during a 1-month-long MIT class in January,
+                    where we formed small groups to
+                    build a competition robot from barebone materials (motors, sheet wood, wheels, fasteners, electronics), game + sizing constraints, and a $100 budget limit aside from
+                     provided materials. Our robot needed to autonomously collect
+                    colored game elements (small pringles cans) and deliver them into designated color zones on the
+                    field. I led the design and manufacturing process, iterating CAD in Onshape
+                    and fabricating parts via 3D printing and lasercutting MDF wood. I iterated the mechanical design
+                    and main assembly to completion within 2 weeks, to provide our software members
+                    enough time to work on camera vision and code.
+                    <br><br> <strong>Tools/Software:</strong> Onshape, 3D printing, Lasercutting
+                </p>
+
+            </div>
+        </section>
+
+        <!-- Project Content -->
+        <section class="project-section">
+
+            <h2>01 / Overview</h2>
+
+            <div class="project-content">
+
+                <!-- Image carousel -->
+                <div class="project-gallery">
+
+                    <button class="gallery-arrow prev" aria-label="Previous image">
+                        &#10094;
+                    </button>
+
+                    <div class="gallery-track">
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Engineering/MASLAB/maslab cad.png" alt="MASLAB Robot CAD">
+                            <figcaption>
+                                <span>Final robot CAD in Onshape</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <video controls playsinline preload="metadata">
+                                <source src="../../assets/videos/Engineering/MASLAB/maslab comp demo.mp4" type="video/mp4">
+                                Your browser does not support this video.
+                            </video>
+                            <figcaption>
+                                <span>Final competition demo; autonomously collecting game elements and depositing into
+                                    respective color zone. </span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Engineering/MASLAB/team pic.jpg" alt="Team pic">
+                            <figcaption>
+                                <span>Our team placed 2nd at the final comp!</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                    </div>
+
+                    <button class="gallery-arrow next" aria-label="Next image">
+                        &#10095;
+                    </button>
+
+                </div>
+
+                <!-- Section text -->
+                <div class="project-text">
+                    <p>
+                        <strong>Design Overview: </strong>
+                    <ul>
+                        <li>Compliant dual-sided intake uses surgical tubing to sweep in game elements. Both sides of
+                            the intake are mechanically coupled via a 1:1 custom gearbox
+                            driven by a motor. The surgical tubing shafts are coupled via belts and pulleys.</li>
+                        <li>Packaged Lipo battery and Raspberry Pi in a modular floor-like arrangement, taking use of vertical space since game rules limited the robot in the X/Y direction.</li>
+                        <li>Experimented with press-fit tolerances for different materials, as we relied on ball bearings for shaft motion.</li>
+                        <li>Worked closely with software lead to find a suitable camera mounting location.</li>
+                    </ul>
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="project-section">
+
+            <h2>02 / Design Process </h2>
+
+            <div class="project-content">
+
+                <!-- Image carousel -->
+                <div class="project-gallery">
+
+                    <button class="gallery-arrow prev" aria-label="Previous image">
+                        &#10094;
+                    </button>
+
+                    <div class="gallery-track">
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Engineering/MASLAB/barebone cad.png" alt="Barebone Robot CAD">
+                            <figcaption>
+                                <span>Week 1: CAD of our barebone robot; learned how to design for tab-and-slot assemblies and ensure that 
+                                    parts are fully constrained
+                                </span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Engineering/MASLAB/barebone robot.jpg" alt="Barebone Robot">
+                            <figcaption>
+                                <span>Week 1: Barebone robot built!</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <video controls playsinline preload="metadata">
+
+                                <source src="../../assets/videos/Engineering/MASLAB/initial tpu stuff.mp4" type="video/mp4">
+
+                                Your browser does not support this video.
+                            </video>
+                            <figcaption>
+                                <span>Week 1: proof-of-concept 3D printed intake, works!</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <video controls playsinline preload="metadata">
+
+                                <source src="../../assets/videos/Engineering/MASLAB/lasercutting mdf.mp4" type="video/mp4">
+
+                                Your browser does not support this video.
+                            </video>
+                            <figcaption>
+                                <span>Lasercutting parts - gained experience in DFM for lasercutting</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <video controls playsinline preload="metadata">
+
+                                <source src="../../assets/videos/Engineering/MASLAB/maslab cad intake demo.mp4" type="video/mp4">
+
+                                Your browser does not support this video.
+                            </video>
+                            <figcaption>
+                                <span>Week 2: CAD of intake transmission</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <video controls playsinline preload="metadata">
+                                <source src="../../assets/videos/Engineering/MASLAB/intake demo.mp4" type="video/mp4">
+
+                                Your browser does not support this video.
+                            </video>
+                            <figcaption>
+                                <span>Week 2: Intake assembled and it works (after some hiccups)!</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+                    </div>
+
+                    <button class="gallery-arrow next" aria-label="Next image">
+                        &#10095;
+                    </button>
+
+                </div>
+
+                <!-- Section text -->
+                <div class="project-text">
+                    <p>
+                        <strong>Ideation: </strong> Since our robot needed to be fully autonomous, we looked for a design concept that could flexibly collect 
+                        cans without needing exact coordination (thus we didn't choose a claw), but a design that could also give us control in detecting the can color 
+                        when intaking cans. Inspired by compliant, sweeping intakes that were used in FTC, we went with that intake idea since it was reliable and simple/compatible with our software goals.
+                        <br>
+                        <strong>Prototyping:</strong> I set a goal to finish the design and assembly in 2 weeks (the class halfway point), so I first made sketches of my ideas, then designed models in Onshape, which I 
+                        then 3D printed/lasercut to rapidly prototype a working intake. I also utilized compliant TPU filament to print timing belts in early prototyping stages, since our timeline was tight 
+                        and ordering parts would take days to arrive.
+                        <br>
+                        <strong>Design progression (Images):</strong> I'd never worked with a lasercutter or sheet wood before this, so I took the first few days to learn tab-and-slot assembly (very time-efficient method for 
+                        sheet material!) and assembled a barebone robot. During this time, I also made a fully 3D printed mockup of the active intake with PLA and TPU; it was helpful to have this proof-of-concept validation before
+                        building the real assembly. 
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="project-section">
+
+            <h2>04 / Results & Outcomes</h2>
+
+            <div class="project-content">
+
+                <!-- Image carousel -->
+                <div class="project-gallery">
+
+                    <button class="gallery-arrow prev" aria-label="Previous image">
+                        &#10094;
+                    </button>
+
+                    <div class="gallery-track">
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Engineering/MASLAB/MASLABrenderedited.png" alt="Render">
+                            <figcaption>
+                                <span>Render I made in Blender for our team page!</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Engineering/MASLAB/maslab pretty pic.jpg" alt="Snow Picture">
+                            <figcaption>
+                                <span>No robots were harmed in the making of this photo (post comp)</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                    </div>
+
+                    <button class="gallery-arrow next" aria-label="Next image">
+                        &#10095;
+                    </button>
+
+                </div>
+
+                <!-- Section text -->
+                <div class="project-text">
+                    <p>
+                        <strong>Results: </strong>
+                    <ul>
+                        <li>We placed 2nd out of 7 teams at the final competition at the end of the month!</li>
+                    </ul>
+                    <strong>Reflections: </strong> This class reminded me a lot of FTC robotics, in that we got to engage with hands-on building, work with multidisciplinary 
+                    teammates, and think creatively to find solutions. I was able to learn new "flavors" of rapid prototyping, namely lasercutting and tab-and-slot assembly, that I'm excited to 
+                    use in future projects.
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <a href="index.html">← Home</a>
+        </footer>
+
+    </main>
+
+    <script>
+        document.querySelectorAll('.project-gallery').forEach(gallery => {
+
+            const track = gallery.querySelector('.gallery-track');
+            const prev = gallery.querySelector('.gallery-arrow.prev');
+            const next = gallery.querySelector('.gallery-arrow.next');
+
+            const originalSlides = Array.from(
+                track.querySelectorAll('.gallery-slide')
+            );
+
+            const total = originalSlides.length;
+
+            if (total === 0) return;
+
+            // Create duplicate slides for seamless looping
+            const firstClone = originalSlides[0].cloneNode(true);
+            const lastClone = originalSlides[total - 1].cloneNode(true);
+
+            track.appendChild(firstClone);
+            track.insertBefore(lastClone, originalSlides[0]);
+
+            const slides = Array.from(
+                track.querySelectorAll('.gallery-slide')
+            );
+
+            // Get the actual position of each slide
+            function getSlidePosition(index) {
+                const trackRect = track.getBoundingClientRect();
+                const slideRect = slides[index].getBoundingClientRect();
+
+                return slideRect.left - trackRect.left + track.scrollLeft;
+            }
+
+            function getCurrentPosition() {
+                let closest = 0;
+                let smallestDistance = Infinity;
+
+                slides.forEach((slide, index) => {
+                    const distance = Math.abs(
+                        track.scrollLeft - getSlidePosition(index)
+                    );
+
+                    if (distance < smallestDistance) {
+                        smallestDistance = distance;
+                        closest = index;
+                    }
+                });
+
+                return closest;
+            }
+
+            // Start at the first original slide
+            track.style.scrollBehavior = 'auto';
+            track.scrollLeft = getSlidePosition(1);
+
+            requestAnimationFrame(() => {
+                track.style.scrollBehavior = '';
+            });
+
+            function updateGallery() {
+                const position = getCurrentPosition();
+                const index = (position - 1 + total) % total;
+
+                gallery.querySelectorAll('.gallery-counter').forEach(counter => {
+                    counter.textContent = `${index + 1} / ${total}`;
+                });
+            }
+
+            function goToSlide(position) {
+                track.scrollTo({
+                    left: getSlidePosition(position),
+                    behavior: 'smooth'
+                });
+            }
+
+            function pauseInactiveVideos() {
+                const position = getCurrentPosition();
+
+                slides.forEach((slide, index) => {
+                    slide.querySelectorAll('video').forEach(video => {
+                        if (index !== position) {
+                            video.pause();
+                        }
+                    });
+                });
+            }
+
+            prev.addEventListener('click', () => {
+                goToSlide(getCurrentPosition() - 1);
+            });
+
+            next.addEventListener('click', () => {
+                goToSlide(getCurrentPosition() + 1);
+            });
+
+            // Handle infinite looping
+            track.addEventListener('scrollend', () => {
+                const position = getCurrentPosition();
+
+                if (position === 0) {
+                    track.style.scrollBehavior = 'auto';
+                    track.scrollLeft = getSlidePosition(total);
+                    track.style.scrollBehavior = '';
+                }
+
+                if (position === total + 1) {
+                    track.style.scrollBehavior = 'auto';
+                    track.scrollLeft = getSlidePosition(1);
+                    track.style.scrollBehavior = '';
+                }
+
+                updateGallery();
+                pauseInactiveVideos();
+            });
+
+            track.addEventListener('scroll', () => {
+                updateGallery();
+                pauseInactiveVideos();
+            });
+
+            updateGallery();
+
+        });
+    </script>
+
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <img src="" alt="">
+    </div>
+    <script src="../../js/lightbox.js"></script>
+</body>
+
+</html>

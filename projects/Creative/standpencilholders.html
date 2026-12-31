@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex, nofollow">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Pencil Holders for Music Stands — Jingjing Wu</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <main class="wrap project-page">
+        <header class="top">
+            <a class="brand" href="../../index.html">Jingjing Wu</a>
+            <nav class="nav">
+                <a href="../../index.html">home</a>
+                <a href="../../engineering.html">engineering</a>
+                <a href="../../creative.html" class="active">creative</a>
+                <a href="../../about.html">about</a>
+            </nav>
+        </header>
+        <div class="project-breadcrumb">
+            <a href="../../creative.html"> ⟵ Back to Portfolio </a>
+        </div>
+
+        <!-- Project Header -->
+        <section class="project-header">
+
+            <h1>Pencil Holders for Wired Music Stands</h1>
+
+            <p class="project-meta">
+                Jan 2024 &nbsp;·&nbsp;
+                Personal Project
+            </p>
+
+            <div class="project-overview">
+
+                <div class="project-hero">
+                    <img src="../../assets/images/Creative/Pencil Holders Music Stand/pencil holders hero.jpg"
+                        alt="Pencil holder collection">
+                </div>
+
+                <p class="project-intro">
+                    <strong>Backstory:</strong> During youth orchestra rehearsals, my stand partner and I kept running
+                    into the problem of our pencil being knocked off the stand on
+                    accident when turning the page. This would happen multiple times during a rehearsal, and I heard
+                    pencils hitting the floor from stands around me as well.
+                    Wanting to find a solution, I designed multiple configurations of a pencil holder that would
+                    securely attach to a wire music stand, and not interfere with page-turning.
+                    The configurations account for different models/styles of music stand, and have been a great help
+                    during rehearsal ever since.
+
+            </div>
+        </section>
+
+        <!-- Project Content -->
+        <section class="project-section">
+
+            <h2>01 / Notes</h2>
+
+            <div class="project-content">
+
+                <!-- Image carousel -->
+                <div class="project-gallery">
+
+                    <button class="gallery-arrow prev" aria-label="Previous image">
+                        &#10094;
+                    </button>
+
+                    <div class="gallery-track">
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Creative/Pencil Holders Music Stand/holder v1 front.jpg"
+                                alt="Pencil holder V1 front">
+                            <figcaption>
+                                <span>V1 front
+                                </span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Creative/Pencil Holders Music Stand/holder v1 back.jpg"
+                                alt="Pencil holder V1 back">
+                            <figcaption>
+                                <span>V1 back</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Creative/Pencil Holders Music Stand/holder v2.jpg"
+                                alt="Pencil holder V2">
+                            <figcaption>
+                                <span>V2</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Creative/Pencil Holders Music Stand/holder v3.jpg"
+                                alt="Pencil holder V3">
+                            <figcaption>
+                                <span>V2</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                        <figure class="gallery-slide lightbox-trigger">
+                            <img src="../../assets/images/Creative/Pencil Holders Music Stand/bow holder.jpg"
+                                alt="Bow holder">
+                            <figcaption>
+                                <span>Bow holder; extra</span>
+                                <span class="gallery-counter">1 / 3</span>
+                            </figcaption>
+                        </figure>
+
+                    </div>
+
+                    <button class="gallery-arrow next" aria-label="Next image">
+                        &#10095;
+                    </button>
+
+                </div>
+
+                <!-- Section text -->
+                <div class="project-text">
+                    <p>
+                    <ul>
+                        <li>Designed in Onshape</li>
+                        <li>Accomodates a variety of wire music stand models </li>
+                    </ul>
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <footer class="footer">
+            <a href="index.html">← Home</a>
+        </footer>
+
+    </main>
+
+    <script>
+        document.querySelectorAll('.project-gallery').forEach(gallery => {
+
+            const track = gallery.querySelector('.gallery-track');
+            const prev = gallery.querySelector('.gallery-arrow.prev');
+            const next = gallery.querySelector('.gallery-arrow.next');
+
+            const originalSlides = Array.from(
+                track.querySelectorAll('.gallery-slide')
+            );
+
+            const total = originalSlides.length;
+
+            if (total === 0) return;
+
+            // Create duplicate slides for seamless looping
+            const firstClone = originalSlides[0].cloneNode(true);
+            const lastClone = originalSlides[total - 1].cloneNode(true);
+
+            track.appendChild(firstClone);
+            track.insertBefore(lastClone, originalSlides[0]);
+
+            const slides = Array.from(
+                track.querySelectorAll('.gallery-slide')
+            );
+
+            // Get the actual position of each slide
+            function getSlidePosition(index) {
+                const trackRect = track.getBoundingClientRect();
+                const slideRect = slides[index].getBoundingClientRect();
+
+                return slideRect.left - trackRect.left + track.scrollLeft;
+            }
+
+            function getCurrentPosition() {
+                let closest = 0;
+                let smallestDistance = Infinity;
+
+                slides.forEach((slide, index) => {
+                    const distance = Math.abs(
+                        track.scrollLeft - getSlidePosition(index)
+                    );
+
+                    if (distance < smallestDistance) {
+                        smallestDistance = distance;
+                        closest = index;
+                    }
+                });
+
+                return closest;
+            }
+
+            // Start at the first original slide
+            track.style.scrollBehavior = 'auto';
+            track.scrollLeft = getSlidePosition(1);
+
+            requestAnimationFrame(() => {
+                track.style.scrollBehavior = '';
+            });
+
+            function updateGallery() {
+                const position = getCurrentPosition();
+                const index = (position - 1 + total) % total;
+
+                gallery.querySelectorAll('.gallery-counter').forEach(counter => {
+                    counter.textContent = `${index + 1} / ${total}`;
+                });
+            }
+
+            function goToSlide(position) {
+                track.scrollTo({
+                    left: getSlidePosition(position),
+                    behavior: 'smooth'
+                });
+            }
+
+            function pauseInactiveVideos() {
+                const position = getCurrentPosition();
+
+                slides.forEach((slide, index) => {
+                    slide.querySelectorAll('video').forEach(video => {
+                        if (index !== position) {
+                            video.pause();
+                        }
+                    });
+                });
+            }
+
+            prev.addEventListener('click', () => {
+                goToSlide(getCurrentPosition() - 1);
+            });
+
+            next.addEventListener('click', () => {
+                goToSlide(getCurrentPosition() + 1);
+            });
+
+            // Handle infinite looping
+            track.addEventListener('scrollend', () => {
+                const position = getCurrentPosition();
+
+                if (position === 0) {
+                    track.style.scrollBehavior = 'auto';
+                    track.scrollLeft = getSlidePosition(total);
+                    track.style.scrollBehavior = '';
+                }
+
+                if (position === total + 1) {
+                    track.style.scrollBehavior = 'auto';
+                    track.scrollLeft = getSlidePosition(1);
+                    track.style.scrollBehavior = '';
+                }
+
+                updateGallery();
+                pauseInactiveVideos();
+            });
+
+            track.addEventListener('scroll', () => {
+                updateGallery();
+                pauseInactiveVideos();
+            });
+
+            updateGallery();
+
+        });
+    </script>
+
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-close" aria-label="Close">&times;</button>
+        <img src="" alt="">
+    </div>
+    <script src="../../js/lightbox.js"></script>
+</body>
+
+</html>
